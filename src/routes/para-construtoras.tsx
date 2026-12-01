@@ -5,7 +5,7 @@ import { FinalCta } from "#/components/home/FinalCta";
 import { Footer } from "#/components/home/Footer";
 import { Gallery } from "#/components/home/Gallery";
 import { Header } from "#/components/home/Header";
-import { WHATSAPP_MESSAGES } from "#/lib/site";
+import { canonical, WHATSAPP_MESSAGES } from "#/lib/site";
 
 const TITLE =
 	"Serralheria para obras residenciais, comerciais e industriais — Metal Esquadrias";
@@ -18,6 +18,7 @@ const SERVICE_ORDER = [
 	"grades",
 	"portoes",
 	"cortinas",
+	"esquadrias",
 ] as const;
 
 const PHOTOS = [
@@ -58,7 +59,9 @@ export const Route = createFileRoute("/para-construtoras")({
 			{ property: "og:title", content: TITLE },
 			{ property: "og:description", content: DESCRIPTION },
 			{ property: "og:type", content: "website" },
+			...canonical("/para-construtoras").meta,
 		],
+		links: canonical("/para-construtoras").links,
 	}),
 	component: ParaConstrutoras,
 });

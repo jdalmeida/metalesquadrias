@@ -3,25 +3,53 @@ import { createRootRoute, HeadContent, Scripts } from "@tanstack/react-router";
 import { TanStackRouterDevtoolsPanel } from "@tanstack/react-router-devtools";
 
 import PostHogProvider from "../integrations/posthog/provider";
-import { NAP } from "../lib/site";
+import { AREA_SERVED, BUSINESS_ID } from "../lib/schema";
+import { NAP, SITE_URL } from "../lib/site";
 
 import appCss from "../styles.css?url";
 
-const LOCAL_BUSINESS_SCHEMA = {
+// ponytail: um @graph global; páginas só acrescentam o que é delas (FAQPage, Service).
+const SITE_SCHEMA = {
 	"@context": "https://schema.org",
-	"@type": "LocalBusiness",
-	name: NAP.name,
-	telephone: NAP.phoneHref.replace("tel:", ""),
-	address: {
-		"@type": "PostalAddress",
-		streetAddress: `${NAP.street} — ${NAP.neighborhood}`,
-		addressLocality: NAP.city,
-		addressRegion: NAP.state,
-		postalCode: NAP.zip,
-		addressCountry: "BR",
-	},
-	sameAs: [NAP.instagramHref],
-	foundingDate: String(NAP.founded),
+	"@graph": [
+		{
+			"@type": "HomeAndConstructionBusiness",
+			"@id": BUSINESS_ID,
+			name: NAP.name,
+			url: `${SITE_URL}/`,
+			logo: `${SITE_URL}/assets/logo-horizontal.svg`,
+			image: `${SITE_URL}/assets/cortina-fachada-comercial.jpg`,
+			telephone: NAP.phoneHref.replace("tel:", ""),
+			address: {
+				"@type": "PostalAddress",
+				streetAddress: `${NAP.street} — ${NAP.neighborhood}`,
+				addressLocality: NAP.city,
+				addressRegion: NAP.state,
+				postalCode: NAP.zip,
+				addressCountry: "BR",
+			},
+			openingHoursSpecification: [
+				["07:00", "12:00"],
+				["13:00", "18:00"],
+			].map(([opens, closes]) => ({
+				"@type": "OpeningHoursSpecification",
+				dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+				opens,
+				closes,
+			})),
+			areaServed: AREA_SERVED,
+			sameAs: [NAP.instagramHref],
+			foundingDate: String(NAP.founded),
+		},
+		{
+			"@type": "WebSite",
+			"@id": `${SITE_URL}/#site`,
+			url: `${SITE_URL}/`,
+			name: NAP.name,
+			inLanguage: "pt-BR",
+			publisher: { "@id": BUSINESS_ID },
+		},
+	],
 };
 
 export const Route = createRootRoute({
@@ -73,7 +101,7 @@ gtag('config', 'G-FGKVHYM2KT');`,
 			},
 			{
 				type: "application/ld+json",
-				children: JSON.stringify(LOCAL_BUSINESS_SCHEMA),
+				children: JSON.stringify(SITE_SCHEMA),
 			},
 		],
 	}),

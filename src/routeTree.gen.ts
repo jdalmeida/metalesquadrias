@@ -11,8 +11,14 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CasaEComercioRouteImport } from './routes/casa-e-comercio'
+import { Route as CoberturaMetalicaRouteImport } from './routes/cobertura-metalica'
+import { Route as CortinaDeFerroRouteImport } from './routes/cortina-de-ferro'
+import { Route as EscadaDeFerroRouteImport } from './routes/escada-de-ferro'
+import { Route as EsquadriasDeFerroRouteImport } from './routes/esquadrias-de-ferro'
+import { Route as GradesDeFerroRouteImport } from './routes/grades-de-ferro'
 import { Route as ParaArquitetosRouteImport } from './routes/para-arquitetos'
 import { Route as ParaConstrutorasRouteImport } from './routes/para-construtoras'
+import { Route as PortaoDeFerroRouteImport } from './routes/portao-de-ferro'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -22,6 +28,31 @@ const IndexRoute = IndexRouteImport.update({
 const CasaEComercioRoute = CasaEComercioRouteImport.update({
   id: '/casa-e-comercio',
   path: '/casa-e-comercio',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoberturaMetalicaRoute = CoberturaMetalicaRouteImport.update({
+  id: '/cobertura-metalica',
+  path: '/cobertura-metalica',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CortinaDeFerroRoute = CortinaDeFerroRouteImport.update({
+  id: '/cortina-de-ferro',
+  path: '/cortina-de-ferro',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EscadaDeFerroRoute = EscadaDeFerroRouteImport.update({
+  id: '/escada-de-ferro',
+  path: '/escada-de-ferro',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsquadriasDeFerroRoute = EsquadriasDeFerroRouteImport.update({
+  id: '/esquadrias-de-ferro',
+  path: '/esquadrias-de-ferro',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GradesDeFerroRoute = GradesDeFerroRouteImport.update({
+  id: '/grades-de-ferro',
+  path: '/grades-de-ferro',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ParaArquitetosRoute = ParaArquitetosRouteImport.update({
@@ -34,45 +65,99 @@ const ParaConstrutorasRoute = ParaConstrutorasRouteImport.update({
   path: '/para-construtoras',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PortaoDeFerroRoute = PortaoDeFerroRouteImport.update({
+  id: '/portao-de-ferro',
+  path: '/portao-de-ferro',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/casa-e-comercio': typeof CasaEComercioRoute
+  '/cobertura-metalica': typeof CoberturaMetalicaRoute
+  '/cortina-de-ferro': typeof CortinaDeFerroRoute
+  '/escada-de-ferro': typeof EscadaDeFerroRoute
+  '/esquadrias-de-ferro': typeof EsquadriasDeFerroRoute
+  '/grades-de-ferro': typeof GradesDeFerroRoute
   '/para-arquitetos': typeof ParaArquitetosRoute
   '/para-construtoras': typeof ParaConstrutorasRoute
+  '/portao-de-ferro': typeof PortaoDeFerroRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/casa-e-comercio': typeof CasaEComercioRoute
+  '/cobertura-metalica': typeof CoberturaMetalicaRoute
+  '/cortina-de-ferro': typeof CortinaDeFerroRoute
+  '/escada-de-ferro': typeof EscadaDeFerroRoute
+  '/esquadrias-de-ferro': typeof EsquadriasDeFerroRoute
+  '/grades-de-ferro': typeof GradesDeFerroRoute
   '/para-arquitetos': typeof ParaArquitetosRoute
   '/para-construtoras': typeof ParaConstrutorasRoute
+  '/portao-de-ferro': typeof PortaoDeFerroRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/casa-e-comercio': typeof CasaEComercioRoute
+  '/cobertura-metalica': typeof CoberturaMetalicaRoute
+  '/cortina-de-ferro': typeof CortinaDeFerroRoute
+  '/escada-de-ferro': typeof EscadaDeFerroRoute
+  '/esquadrias-de-ferro': typeof EsquadriasDeFerroRoute
+  '/grades-de-ferro': typeof GradesDeFerroRoute
   '/para-arquitetos': typeof ParaArquitetosRoute
   '/para-construtoras': typeof ParaConstrutorasRoute
+  '/portao-de-ferro': typeof PortaoDeFerroRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
-    '/' | '/casa-e-comercio' | '/para-arquitetos' | '/para-construtoras'
+    | '/'
+    | '/casa-e-comercio'
+    | '/cobertura-metalica'
+    | '/cortina-de-ferro'
+    | '/escada-de-ferro'
+    | '/esquadrias-de-ferro'
+    | '/grades-de-ferro'
+    | '/para-arquitetos'
+    | '/para-construtoras'
+    | '/portao-de-ferro'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/casa-e-comercio' | '/para-arquitetos' | '/para-construtoras'
+  to:
+    | '/'
+    | '/casa-e-comercio'
+    | '/cobertura-metalica'
+    | '/cortina-de-ferro'
+    | '/escada-de-ferro'
+    | '/esquadrias-de-ferro'
+    | '/grades-de-ferro'
+    | '/para-arquitetos'
+    | '/para-construtoras'
+    | '/portao-de-ferro'
   id:
     | '__root__'
     | '/'
     | '/casa-e-comercio'
+    | '/cobertura-metalica'
+    | '/cortina-de-ferro'
+    | '/escada-de-ferro'
+    | '/esquadrias-de-ferro'
+    | '/grades-de-ferro'
     | '/para-arquitetos'
     | '/para-construtoras'
+    | '/portao-de-ferro'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CasaEComercioRoute: typeof CasaEComercioRoute
+  CoberturaMetalicaRoute: typeof CoberturaMetalicaRoute
+  CortinaDeFerroRoute: typeof CortinaDeFerroRoute
+  EscadaDeFerroRoute: typeof EscadaDeFerroRoute
+  EsquadriasDeFerroRoute: typeof EsquadriasDeFerroRoute
+  GradesDeFerroRoute: typeof GradesDeFerroRoute
   ParaArquitetosRoute: typeof ParaArquitetosRoute
   ParaConstrutorasRoute: typeof ParaConstrutorasRoute
+  PortaoDeFerroRoute: typeof PortaoDeFerroRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -91,6 +176,41 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CasaEComercioRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/cobertura-metalica': {
+      id: '/cobertura-metalica'
+      path: '/cobertura-metalica'
+      fullPath: '/cobertura-metalica'
+      preLoaderRoute: typeof CoberturaMetalicaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cortina-de-ferro': {
+      id: '/cortina-de-ferro'
+      path: '/cortina-de-ferro'
+      fullPath: '/cortina-de-ferro'
+      preLoaderRoute: typeof CortinaDeFerroRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/escada-de-ferro': {
+      id: '/escada-de-ferro'
+      path: '/escada-de-ferro'
+      fullPath: '/escada-de-ferro'
+      preLoaderRoute: typeof EscadaDeFerroRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/esquadrias-de-ferro': {
+      id: '/esquadrias-de-ferro'
+      path: '/esquadrias-de-ferro'
+      fullPath: '/esquadrias-de-ferro'
+      preLoaderRoute: typeof EsquadriasDeFerroRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/grades-de-ferro': {
+      id: '/grades-de-ferro'
+      path: '/grades-de-ferro'
+      fullPath: '/grades-de-ferro'
+      preLoaderRoute: typeof GradesDeFerroRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/para-arquitetos': {
       id: '/para-arquitetos'
       path: '/para-arquitetos'
@@ -105,14 +225,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ParaConstrutorasRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/portao-de-ferro': {
+      id: '/portao-de-ferro'
+      path: '/portao-de-ferro'
+      fullPath: '/portao-de-ferro'
+      preLoaderRoute: typeof PortaoDeFerroRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CasaEComercioRoute: CasaEComercioRoute,
+  CoberturaMetalicaRoute: CoberturaMetalicaRoute,
+  CortinaDeFerroRoute: CortinaDeFerroRoute,
+  EscadaDeFerroRoute: EscadaDeFerroRoute,
+  EsquadriasDeFerroRoute: EsquadriasDeFerroRoute,
+  GradesDeFerroRoute: GradesDeFerroRoute,
   ParaArquitetosRoute: ParaArquitetosRoute,
   ParaConstrutorasRoute: ParaConstrutorasRoute,
+  PortaoDeFerroRoute: PortaoDeFerroRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -6,7 +6,7 @@ import { Footer } from "#/components/home/Footer";
 import { Gallery } from "#/components/home/Gallery";
 import { Header } from "#/components/home/Header";
 import { SERVICE_ORDER } from "#/lib/services";
-import { WHATSAPP_MESSAGES } from "#/lib/site";
+import { canonical, WHATSAPP_MESSAGES } from "#/lib/site";
 
 const TITLE = "Serralheria para sua casa ou seu comércio — Metal Esquadrias";
 const DESCRIPTION =
@@ -47,7 +47,9 @@ export const Route = createFileRoute("/casa-e-comercio")({
 			{ property: "og:title", content: TITLE },
 			{ property: "og:description", content: DESCRIPTION },
 			{ property: "og:type", content: "website" },
+			...canonical("/casa-e-comercio").meta,
 		],
+		links: canonical("/casa-e-comercio").links,
 	}),
 	component: CasaEComercio,
 });

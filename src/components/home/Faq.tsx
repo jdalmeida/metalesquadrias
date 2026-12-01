@@ -1,4 +1,6 @@
-const FAQS = [
+import type { FaqItem } from "#/lib/schema";
+
+export const FAQS: FaqItem[] = [
 	{
 		q: "Quanto custa?",
 		a: "Cada peça é feita sob medida, então o preço sai depois da medição. O orçamento é gratuito e sem compromisso.",
@@ -29,7 +31,7 @@ const FAQS = [
 	},
 ];
 
-export function Faq() {
+export function Faq({ items = FAQS }: { items?: FaqItem[] }) {
 	return (
 		<section id="faq" className="border-b border-border-subtle bg-background">
 			<div className="page-wrap py-16 md:py-20">
@@ -37,7 +39,7 @@ export function Faq() {
 					Perguntas frequentes
 				</h2>
 				<div className="mt-8 max-w-2xl divide-y divide-border-default border-y border-border-default">
-					{FAQS.map((faq) => (
+					{items.map((faq) => (
 						<details key={faq.q} className="group py-4">
 							<summary className="flex cursor-pointer list-none items-center justify-between font-medium text-strong">
 								{faq.q}

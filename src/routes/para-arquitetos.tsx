@@ -5,13 +5,14 @@ import { FinalCta } from "#/components/home/FinalCta";
 import { Footer } from "#/components/home/Footer";
 import { Gallery } from "#/components/home/Gallery";
 import { Header } from "#/components/home/Header";
-import { WHATSAPP_MESSAGES } from "#/lib/site";
+import { canonical, WHATSAPP_MESSAGES } from "#/lib/site";
 
 const TITLE = "Serralheria para projetos de arquitetura — Metal Esquadrias";
 const DESCRIPTION =
 	"Analisamos o detalhamento, medimos o local e preparamos um orçamento por escrito para escadas, grades, pergolados, portões e cortinas de ferro.";
 
 const SERVICE_ORDER = [
+	"esquadrias",
 	"escadas",
 	"grades",
 	"estruturas",
@@ -48,7 +49,9 @@ export const Route = createFileRoute("/para-arquitetos")({
 			{ property: "og:title", content: TITLE },
 			{ property: "og:description", content: DESCRIPTION },
 			{ property: "og:type", content: "website" },
+			...canonical("/para-arquitetos").meta,
 		],
+		links: canonical("/para-arquitetos").links,
 	}),
 	component: ParaArquitetos,
 });

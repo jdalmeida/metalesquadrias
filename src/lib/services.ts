@@ -1,5 +1,12 @@
 import type { LucideIcon } from "lucide-react";
-import { DoorClosed, Fence, Milestone, Tent, Wrench } from "lucide-react";
+import {
+	AppWindow,
+	DoorClosed,
+	Fence,
+	Milestone,
+	Tent,
+	Wrench,
+} from "lucide-react";
 import { WHATSAPP_MESSAGES } from "#/lib/site";
 
 export type ServiceId =
@@ -8,7 +15,8 @@ export type ServiceId =
 	| "grades"
 	| "portoes"
 	| "manutencao"
-	| "estruturas";
+	| "estruturas"
+	| "esquadrias";
 
 export type Service = {
 	id: ServiceId;
@@ -18,6 +26,8 @@ export type Service = {
 	photo?: string;
 	cta: string;
 	message: string;
+	/** Página própria do serviço (galeria + perguntas). */
+	href?: string;
 };
 
 export const SERVICES: Record<ServiceId, Service> = {
@@ -30,6 +40,7 @@ export const SERVICES: Record<ServiceId, Service> = {
 		photo: "/assets/cortina4.jpg",
 		cta: "Pedir orçamento de cortina",
 		message: WHATSAPP_MESSAGES.cortinas,
+		href: "/cortina-de-ferro",
 	},
 	escadas: {
 		id: "escadas",
@@ -39,6 +50,7 @@ export const SERVICES: Record<ServiceId, Service> = {
 		photo: "/assets/escada.jpg",
 		cta: "Pedir orçamento de escada",
 		message: WHATSAPP_MESSAGES.escadas,
+		href: "/escada-de-ferro",
 	},
 	grades: {
 		id: "grades",
@@ -48,6 +60,7 @@ export const SERVICES: Record<ServiceId, Service> = {
 		photo: "/assets/grade_janela.jpg",
 		cta: "Pedir orçamento de grade",
 		message: WHATSAPP_MESSAGES.grades,
+		href: "/grades-de-ferro",
 	},
 	portoes: {
 		id: "portoes",
@@ -57,6 +70,7 @@ export const SERVICES: Record<ServiceId, Service> = {
 		photo: "/assets/portao-garagem.jpg",
 		cta: "Pedir orçamento de portão",
 		message: WHATSAPP_MESSAGES.portoes,
+		href: "/portao-de-ferro",
 	},
 	manutencao: {
 		id: "manutencao",
@@ -66,6 +80,7 @@ export const SERVICES: Record<ServiceId, Service> = {
 		icon: Wrench,
 		cta: "Pedir avaliação da cortina",
 		message: WHATSAPP_MESSAGES.manutencao,
+		href: "/cortina-de-ferro",
 	},
 	estruturas: {
 		id: "estruturas",
@@ -75,6 +90,17 @@ export const SERVICES: Record<ServiceId, Service> = {
 		photo: "/assets/cobertura-garagem.jpg",
 		cta: "Pedir orçamento de estrutura",
 		message: WHATSAPP_MESSAGES.estruturas,
+		href: "/cobertura-metalica",
+	},
+	esquadrias: {
+		id: "esquadrias",
+		name: "Esquadrias de ferro",
+		description: "Janelas e portas de ferro sob medida, a partir do projeto.",
+		icon: AppWindow,
+		photo: "/assets/esquadria-pavilhao.jpg",
+		cta: "Enviar projeto para orçamento",
+		message: WHATSAPP_MESSAGES.esquadrias,
+		href: "/esquadrias-de-ferro",
 	},
 };
 
@@ -85,4 +111,5 @@ export const SERVICE_ORDER: ServiceId[] = [
 	"portoes",
 	"manutencao",
 	"estruturas",
+	"esquadrias",
 ];

@@ -54,6 +54,14 @@ export function ServiceCard({
 					<MessageCircle className="size-4" />
 					{service.cta}
 				</a>
+				{service.href && (
+					<a
+						href={service.href}
+						className="mt-2 w-fit text-sm text-foreground underline underline-offset-4 hover:text-strong"
+					>
+						Ver fotos e perguntas frequentes
+					</a>
+				)}
 			</div>
 		</div>
 	);

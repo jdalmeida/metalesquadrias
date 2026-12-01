@@ -1,6 +1,15 @@
 export const WHATSAPP_NUMBER = "5551998493450";
 
-export const SITE_URL = "https://www.metalesquadrias.com.br";
+export const SITE_URL = "https://metalesquadrias.com.br";
+
+/** canonical + og:url sempre no host sem www (o Google indexou www e sem-www separados). */
+export function canonical(path: string) {
+	const href = `${SITE_URL}${path}`;
+	return {
+		meta: [{ property: "og:url", content: href }],
+		links: [{ rel: "canonical", href }],
+	};
+}
 
 export const NAP = {
 	name: "Metal Esquadrias",
@@ -42,4 +51,18 @@ export const WHATSAPP_MESSAGES = {
 		"Olá, vim pela página para construtoras e quero enviar um projeto para orçamento.",
 	casaEComercio:
 		"Olá, vim pela página para casa e comércio e quero pedir um orçamento. Posso enviar uma foto e a medida aproximada?",
+	esquadrias:
+		"Olá, vim pelo site da Metal Esquadrias e quero enviar um projeto de esquadrias de ferro para orçamento.",
+	paginaPortao:
+		"Olá, vim pela página de portões do site e quero pedir um orçamento de portão. Posso enviar uma foto do vão e a medida aproximada?",
+	paginaCortina:
+		"Olá, vim pela página de cortinas de ferro do site e quero pedir um orçamento para o meu comércio.",
+	paginaEsquadrias:
+		"Olá, vim pela página de esquadrias de ferro do site e quero enviar um projeto de janelas e portas para orçamento.",
+	paginaEscadas:
+		"Olá, vim pela página de escadas do site e quero pedir um orçamento de escada ou guarda-corpo.",
+	paginaGrades:
+		"Olá, vim pela página de grades do site e quero pedir um orçamento de grade ou sacada. Posso enviar uma foto do local?",
+	paginaCobertura:
+		"Olá, vim pela página de coberturas do site e quero pedir um orçamento de cobertura ou estrutura metálica.",
 } as const;

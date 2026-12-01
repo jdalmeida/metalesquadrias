@@ -2,12 +2,24 @@ import { usePostHog } from "@posthog/react";
 import { Instagram } from "lucide-react";
 import { NAP } from "#/lib/site";
 
+const FOOTER_LINKS = [
+	["/cortina-de-ferro", "Cortina de ferro para loja"],
+	["/portao-de-ferro", "Portão de ferro"],
+	["/esquadrias-de-ferro", "Esquadrias de ferro"],
+	["/escada-de-ferro", "Escada e guarda-corpo"],
+	["/grades-de-ferro", "Grades e sacadas"],
+	["/cobertura-metalica", "Cobertura e estrutura metálica"],
+	["/casa-e-comercio", "Casa e comércio"],
+	["/para-arquitetos", "Para arquitetos"],
+	["/para-construtoras", "Para construtoras"],
+] as const;
+
 export function Footer() {
 	const posthog = usePostHog();
 
 	return (
 		<footer className="bg-dark-2">
-			<div className="page-wrap grid gap-10 py-14 md:grid-cols-[1.2fr_1fr_1fr]">
+			<div className="page-wrap grid gap-10 py-14 md:grid-cols-[1.2fr_1fr_1fr_1fr]">
 				<div>
 					<img
 						src="/assets/logo-horizontal-white.svg"
@@ -29,6 +41,22 @@ export function Footer() {
 						{NAP.instagramHandle}
 					</a>
 				</div>
+
+				<nav aria-label="Serviços">
+					<h3 className="text-sm font-semibold text-on-dark">Serviços</h3>
+					<ul className="mt-3 space-y-1 text-sm">
+						{FOOTER_LINKS.map(([href, label]) => (
+							<li key={href}>
+								<a
+									href={href}
+									className="text-on-dark-muted hover:text-primary"
+								>
+									{label}
+								</a>
+							</li>
+						))}
+					</ul>
+				</nav>
 
 				<div>
 					<h3 className="text-sm font-semibold text-on-dark">Endereço</h3>

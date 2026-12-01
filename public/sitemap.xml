@@ -1,23 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.metalesquadrias.com.br/</loc>
+    <loc>https://metalesquadrias.com.br/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.metalesquadrias.com.br/para-arquitetos</loc>
+    <loc>https://metalesquadrias.com.br/para-arquitetos</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.metalesquadrias.com.br/para-construtoras</loc>
+    <loc>https://metalesquadrias.com.br/para-construtoras</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.metalesquadrias.com.br/casa-e-comercio</loc>
+    <loc>https://metalesquadrias.com.br/casa-e-comercio</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://metalesquadrias.com.br/cortina-de-ferro</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://metalesquadrias.com.br/portao-de-ferro</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://metalesquadrias.com.br/esquadrias-de-ferro</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://metalesquadrias.com.br/escada-de-ferro</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://metalesquadrias.com.br/grades-de-ferro</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://metalesquadrias.com.br/cobertura-metalica</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
 </urlset>
