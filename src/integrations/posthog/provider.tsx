@@ -8,15 +8,13 @@ const posthogHost = env.VITE_PUBLIC_POSTHOG_HOST;
 
 if (typeof window !== "undefined") {
 	if (!projectToken || !posthogHost) {
-		if (import.meta.env.DEV) {
-			const missingVariable = !projectToken
-				? "VITE_PUBLIC_POSTHOG_PROJECT_TOKEN"
-				: "VITE_PUBLIC_POSTHOG_HOST";
-
-			throw new Error(
-				`${missingVariable} variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once ${missingVariable} is configured`,
-			);
-		}
+		const missingVariable = !projectToken
+			? "VITE_PUBLIC_POSTHOG_PROJECT_TOKEN"
+			: "VITE_PUBLIC_POSTHOG_HOST";
+		const message = `${missingVariable} variable required by PostHog is missing or un-configured, this causes events to be silently missed. This error stops appearing once ${missingVariable} is configured`;
+		if (import.meta.env.DEV) throw new Error(message);
+		// ponytail: prod used to skip init silently; log so the next missing env is seen in the browser console
+		console.error(message);
 	} else {
 		posthog.init(projectToken, {
 			api_host: posthogHost,
