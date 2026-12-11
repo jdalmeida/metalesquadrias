@@ -51,11 +51,18 @@ For host-specific presets (Vercel, Netlify, Cloudflare, AWS Lambda, etc.) and tu
 
 1. Create a PostHog account at [posthog.com](https://posthog.com)
 2. Get your Project API Key from [Project Settings](https://app.posthog.com/project/settings)
-3. Set `VITE_POSTHOG_KEY` in your `.env.local`
+3. Copy `.env.example` to `.env.local` and set both variables:
 
-### Optional Configuration
+```bash
+VITE_PUBLIC_POSTHOG_PROJECT_TOKEN=<ph_project_token>
+VITE_PUBLIC_POSTHOG_HOST=https://us.i.posthog.com
+```
 
-- `VITE_POSTHOG_HOST` - Set this if you're using PostHog Cloud EU (`https://eu.i.posthog.com`) or self-hosting
+Both are required. Use `https://eu.i.posthog.com` for PostHog Cloud EU, or your own URL if self-hosting.
+
+Vite inlines `VITE_*` variables at build time, so they must be set in the environment that runs `build`, not only where the server runs. Changing them requires a rebuild.
+
+If either variable is missing, the app throws an error in the browser during development, and a production build skips PostHog initialization and logs an error to the browser console.
 
 
 ## T3Env
