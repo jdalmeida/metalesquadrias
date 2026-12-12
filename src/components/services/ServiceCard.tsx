@@ -1,5 +1,5 @@
 import { usePostHog } from "@posthog/react";
-import { MessageCircle } from "lucide-react";
+import { ChevronRight, MessageCircle } from "lucide-react";
 import type { Service } from "#/lib/services";
 import { whatsappHref } from "#/lib/site";
 
@@ -32,7 +32,19 @@ export function ServiceCard({
 				</div>
 			)}
 			<div className="flex flex-1 flex-col p-5">
-				<Icon className="size-5 text-primary" />
+				<div className="flex items-center justify-between gap-3">
+					<Icon className="size-5 text-primary" />
+					{service.href && (
+						<a
+							href={service.href}
+							aria-label={`Ver mais sobre ${service.name}`}
+							className="inline-flex items-center gap-0.5 text-sm font-medium text-foreground hover:text-strong"
+						>
+							Ver mais
+							<ChevronRight className="size-4" />
+						</a>
+					)}
+				</div>
 				<h3 className="mt-3 font-heading text-lg font-semibold text-strong">
 					{service.name}
 				</h3>
@@ -49,19 +61,11 @@ export function ServiceCard({
 					}
 					target="_blank"
 					rel="noreferrer"
-					className="mt-4 inline-flex w-fit items-center gap-2 text-sm font-semibold text-primary hover:text-primary-hover"
+					className="mt-4 inline-flex items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground shadow-sm transition-colors hover:bg-primary-hover"
 				>
 					<MessageCircle className="size-4" />
 					{service.cta}
 				</a>
-				{service.href && (
-					<a
-						href={service.href}
-						className="mt-2 w-fit text-sm text-foreground underline underline-offset-4 hover:text-strong"
-					>
-						Ver fotos e perguntas frequentes
-					</a>
-				)}
 			</div>
 		</div>
 	);
