@@ -38,6 +38,21 @@ export function FinalCta({
 					Mandar fotos no WhatsApp
 				</a>
 			</div>
+			{/* ponytail: lives here because every page already passes its own message to FinalCta */}
+			<a
+				href={whatsappHref(message)}
+				onClick={() =>
+					posthog.capture("whatsapp_quote_requested", {
+						placement: "sticky_mobile",
+					})
+				}
+				target="_blank"
+				rel="noreferrer"
+				className="fixed inset-x-0 bottom-0 z-40 flex items-center justify-center gap-2 bg-primary px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] font-semibold text-primary-foreground shadow-[0_-2px_8px_rgb(0_0_0/0.15)] md:hidden"
+			>
+				<MessageCircle className="size-4" />
+				Pedir orçamento no WhatsApp
+			</a>
 		</section>
 	);
 }

@@ -18,7 +18,7 @@ export function Footer() {
 	const posthog = usePostHog();
 
 	return (
-		<footer className="bg-dark-2">
+		<footer className="bg-dark-2 pb-14 md:pb-0">
 			<div className="page-wrap grid gap-10 py-14 md:grid-cols-[1.2fr_1fr_1fr_1fr]">
 				<div>
 					<img
