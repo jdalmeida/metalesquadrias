@@ -56,7 +56,7 @@ export function serviceHead(p: ServicePage) {
 export function ServiceLanding({ page: p }: { page: ServicePage }) {
 	return (
 		<>
-			<Header />
+			<Header message={p.message} />
 			<main>
 				<AudienceHero
 					kicker={p.kicker}

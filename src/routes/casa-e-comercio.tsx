@@ -57,7 +57,7 @@ export const Route = createFileRoute("/casa-e-comercio")({
 function CasaEComercio() {
 	return (
 		<>
-			<Header />
+			<Header message={WHATSAPP_MESSAGES.casaEComercio} />
 			<main>
 				<AudienceHero
 					kicker="Para casa e comércio"

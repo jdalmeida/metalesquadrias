@@ -10,7 +10,11 @@ const NAV_LINKS = [
 	{ href: "/#faq", label: "Perguntas" },
 ];
 
-export function Header() {
+export function Header({
+	message = WHATSAPP_MESSAGES.home,
+}: {
+	message?: string;
+}) {
 	const posthog = usePostHog();
 
 	return (
@@ -47,7 +51,7 @@ export function Header() {
 						{NAP.phoneDisplay}
 					</a>
 					<a
-						href={whatsappHref(WHATSAPP_MESSAGES.home)}
+						href={whatsappHref(message)}
 						onClick={() =>
 							posthog.capture("whatsapp_quote_requested", {
 								placement: "header",

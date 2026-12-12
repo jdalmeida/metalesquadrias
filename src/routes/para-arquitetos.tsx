@@ -59,7 +59,7 @@ export const Route = createFileRoute("/para-arquitetos")({
 function ParaArquitetos() {
 	return (
 		<>
-			<Header />
+			<Header message={WHATSAPP_MESSAGES.paraArquitetos} />
 			<main>
 				<AudienceHero
 					kicker="Para arquitetos"
