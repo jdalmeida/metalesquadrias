@@ -10,7 +10,7 @@ import { canonical, WHATSAPP_MESSAGES } from "#/lib/site";
 
 const TITLE = "Serralheria para sua casa ou seu comércio — Metal Esquadrias";
 const DESCRIPTION =
-	"Envie uma foto e a medida aproximada. Portões, escadas, grades, sacadas, pergolados e cortinas de ferro sob medida em Santa Cruz do Sul.";
+	"Envie uma foto e a medida aproximada. Portões, escadas, grades, sacadas, pergolados e cortinas de ferro sob medida em Santa Cruz do Sul e região.";
 
 const PHOTOS = [
 	{ src: "/assets/portao-garagem.jpg", caption: "Portão de garagem" },

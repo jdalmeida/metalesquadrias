@@ -1,11 +1,23 @@
+import { SERVICE_REGIONS } from "#/lib/service-area";
 import { SITE_URL } from "#/lib/site";
 
 export const BUSINESS_ID = `${SITE_URL}/#empresa`;
 
-/** Raio confirmado em docs/01-voz-metal-esquadrias.md §9. */
-export const AREA_SERVED = ["Vale do Rio Pardo", "Vale do Taquari"].map(
-	(name) => ({ "@type": "AdministrativeArea", name }),
-);
+/** Raio confirmado em docs/01-voz-metal-esquadrias.md §9; cidades em lib/service-area.ts. */
+export const AREA_SERVED_REGIONS = SERVICE_REGIONS.map((r) => ({
+	"@type": "AdministrativeArea",
+	name: `${r.name}, RS`,
+}));
+
+/** Versão completa (regiões com as cidades), só no LocalBusiness global. */
+export const AREA_SERVED = SERVICE_REGIONS.map((r) => ({
+	"@type": "AdministrativeArea",
+	name: `${r.name}, RS`,
+	containsPlace: r.cities.map((city) => ({
+		"@type": "City",
+		name: `${city}, RS`,
+	})),
+}));
 
 export type FaqItem = { q: string; a: string };
 
@@ -36,7 +48,7 @@ export function serviceSchema(s: {
 		url: `${SITE_URL}${s.path}`,
 		image: `${SITE_URL}${s.image}`,
 		provider: { "@id": BUSINESS_ID },
-		areaServed: AREA_SERVED,
+		areaServed: AREA_SERVED_REGIONS,
 	};
 }
 

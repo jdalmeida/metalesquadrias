@@ -11,11 +11,11 @@ const PAGE: ServicePage = {
 	path: "/esquadrias-de-ferro",
 	service: "Esquadrias de ferro sob medida",
 	title:
-		"Esquadrias de ferro sob medida em Santa Cruz do Sul — Metal Esquadrias",
+		"Esquadrias de ferro sob medida em Santa Cruz do Sul e região — Metal Esquadrias",
 	description:
 		"Janelas e portas de ferro sob medida, a partir do projeto de arquitetura. Recebemos o detalhamento, medimos no local e entregamos orçamento por escrito.",
 	kicker: "Para arquitetos e obras",
-	h1: "Esquadrias de ferro sob medida em Santa Cruz do Sul",
+	h1: "Esquadrias de ferro sob medida em Santa Cruz do Sul e região",
 	text: "Janelas e portas de ferro fabricadas a partir do seu projeto. Recebemos o detalhamento, medimos no local e entregamos o orçamento por escrito.",
 	cta: "Enviar projeto para orçamento",
 	message: WHATSAPP_MESSAGES.paginaEsquadrias,
@@ -77,7 +77,7 @@ const PAGE: ServicePage = {
 		},
 		{
 			q: "Atendem obras fora de Santa Cruz do Sul?",
-			a: "Sim. Atendemos a Região dos Vales (Taquari e Rio Pardo).",
+			a: "Sim. Atendemos o Vale do Rio Pardo, o Vale do Taquari, Cachoeira do Sul e a região de Santa Maria, com medição e instalação feitas pela nossa equipe. A lista de cidades está na página inicial.",
 		},
 		FAQS[2],
 	],

@@ -153,9 +153,9 @@ isso constrói autoridade — desde que traduzido.
 
 **Usar:** sob medida · fabricação própria · medição no local · orçamento por
 escrito · instalação · prazo de entrega · Santa Cruz do Sul e região · Vale do
-Rio Pardo · ferro · aço galvanizado · pintura eletrostática · cortina de ferro ·
-porta de rolo · transvision · automatizada · guarda-corpo · portão social ·
-portão basculante
+Rio Pardo · Vale do Taquari · região de Santa Maria · ferro · aço galvanizado ·
+pintura eletrostática · cortina de ferro · porta de rolo · transvision ·
+automatizada · guarda-corpo · portão social · portão basculante
 
 **Evitar:** excelência · impecável · incomparável · qualidade superior · líder
 de mercado · soluções (como substantivo genérico) · parceiros de confiança ·
@@ -199,7 +199,7 @@ entender do que a empresa se trata.
 ## 9. Dados importantes
 
 1. **Ano de fundação.** 1989
-2. **Raio de atendimento.** Região dos Vales (Taquari e Rio Pardo)
+2. **Raio de atendimento.** Vale do Rio Pardo, Vale do Taquari, região de Cachoeira do Sul (Cachoeira do Sul, Paraíso do Sul, Novo Cabrais e Restinga Seca) e região de Santa Maria (COREDE Central). Ampliado em 14/12/2026; a lista de municípios fica em `src/lib/service-area.ts`.
 3. **Prazo médio real** Depende do local e do tipo de peça tudo é sob medida.
 4. **Existe garantia?** Depende da peça
 5. **Faz manutenção de cortina/porta automatizada que não foi instalada pela empresa?** Sim

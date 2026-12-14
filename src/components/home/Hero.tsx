@@ -20,7 +20,8 @@ export function Hero() {
 						para sua casa, seu comércio ou sua obra
 					</h1>
 					<p className="mt-5 max-w-md text-lg text-foreground">
-						Atendemos Santa Cruz do Sul e a Região dos Vales. O processo inclui
+						Atendemos Santa Cruz do Sul, o Vale do Rio Pardo, o Vale do Taquari,
+						Cachoeira do Sul e a região de Santa Maria. O processo inclui
 						medição, orçamento por escrito e instalação.
 					</p>
 					<div className="mt-8 flex flex-wrap gap-3">

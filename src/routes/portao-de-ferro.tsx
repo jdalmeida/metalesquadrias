@@ -12,11 +12,11 @@ const PRICE = FAQS[0].a;
 const PAGE: ServicePage = {
 	path: "/portao-de-ferro",
 	service: "Portão de ferro sob medida",
-	title: "Portão de ferro sob medida em Santa Cruz do Sul — Metal Esquadrias",
+	title: "Portão de ferro sob medida em Santa Cruz do Sul e região — Metal Esquadrias",
 	description:
-		"Portão de ferro social, basculante e de garagem, sob medida, com medição no local, instalação e motor. Serralheria em Santa Cruz do Sul.",
+		"Portão de ferro social, basculante e de garagem, sob medida, com medição no local, instalação e motor. Santa Cruz do Sul, Vales e Santa Maria.",
 	kicker: "Para quem está construindo ou reformando",
-	h1: "Portão de ferro sob medida em Santa Cruz do Sul",
+	h1: "Portão de ferro sob medida em Santa Cruz do Sul e região",
 	text: "Fabricamos o portão para o vão da sua obra: social, basculante ou de garagem. A instalação é feita pela nossa equipe, com opção de motor.",
 	cta: "Enviar foto do vão do portão",
 	message: WHATSAPP_MESSAGES.paginaPortao,
@@ -50,7 +50,7 @@ const PAGE: ServicePage = {
 	faqs: [
 		{
 			q: "Quem faz portão de ferro em Santa Cruz do Sul?",
-			a: "A Metal Esquadrias fabrica e instala portão de ferro sob medida desde 1989, na fábrica do Distrito Industrial de Santa Cruz do Sul. Atendemos a Região dos Vales (Taquari e Rio Pardo).",
+			a: "A Metal Esquadrias fabrica e instala portão de ferro sob medida desde 1989, na fábrica do Distrito Industrial de Santa Cruz do Sul. Atendemos o Vale do Rio Pardo, o Vale do Taquari, Cachoeira do Sul e a região de Santa Maria.",
 		},
 		{
 			q: "Vocês fazem portão automático?",
