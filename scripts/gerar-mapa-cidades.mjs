@@ -9,12 +9,23 @@
  * tbrugz/geodata-br (baixada automaticamente se nenhum arquivo for passado).
  */
 import { readFile, writeFile } from "node:fs/promises";
-import { MAIN_CITIES, SERVICE_REGIONS } from "../src/lib/service-area.ts";
+import { SERVICE_REGIONS } from "../src/lib/service-area.ts";
 
 const MESH_URL =
 	"https://raw.githubusercontent.com/tbrugz/geodata-br/master/geojson/geojs-43-mun.json";
 const OUT = new URL("../public/mapa-cidades-atendidas.svg", import.meta.url);
 const FACTORY_CITY = "Santa Cruz do Sul";
+// Cidades com nome escrito no mapa. Poucas e espaçadas, para os nomes não se encostarem;
+// a lista completa fica logo abaixo do mapa, em texto.
+const LABELED_CITIES = [
+	"Santa Maria",
+	"Cachoeira do Sul",
+	"Candelária",
+	"Rio Pardo",
+	"Venâncio Aires",
+	"Lajeado",
+	"Encantado",
+];
 const WIDTH = 800;
 const MARGIN_DEG = 0.15;
 const SIMPLIFY_PX = 1.2;
@@ -166,7 +177,7 @@ const context = shapes.filter((s) => !s.region);
 const served = shapes.filter((s) => s.region && norm(s.name) !== norm(FACTORY_CITY));
 const factoryShape = shapes.find((s) => norm(s.name) === norm(FACTORY_CITY));
 const factory = point(FACTORY_CITY);
-const labels = MAIN_CITIES.filter((c) => c !== FACTORY_CITY).map(point);
+const labels = LABELED_CITIES.map(point);
 
 const label = ({ name, x, y }, cls = "l") =>
 	`<text class="${cls}" x="${x}" y="${y}">${esc(name)}</text>`;
@@ -179,14 +190,14 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${WIDTH} ${HEI
 path{stroke:${C.line};stroke-width:.8;stroke-linejoin:round}
 .c{fill:${C.context}}.s{fill:${C.red};fill-opacity:.35}.f{fill:${C.red}}
 text{font-family:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;fill:${C.ink};paint-order:stroke;stroke:#fff;stroke-width:3.5px;stroke-linejoin:round;text-anchor:middle}
-.l{font-size:15px;font-weight:500}.fl{font-size:17px;font-weight:700}
+.l{font-size:15px;font-weight:500}.fl{font-size:17px;font-weight:700;text-anchor:start}
 </style>
 <g class="c">${context.map((s) => `<path d="${s.d}"/>`).join("")}</g>
 <g class="s">${served.map((s) => `<path d="${s.d}"/>`).join("")}</g>
 <path class="f" d="${factoryShape.d}"/>
 ${labels.map((l) => `<circle cx="${l.x}" cy="${l.y}" r="3" fill="${C.ink}"/>${label({ ...l, y: r1(l.y - 8) })}`).join("\n")}
 <circle cx="${factory.x}" cy="${factory.y}" r="7" fill="${C.ink}" stroke="#fff" stroke-width="2.5"/>
-${label({ name: "Fábrica · Santa Cruz do Sul", x: factory.x, y: r1(factory.y - 14) }, "fl")}
+${label({ name: FACTORY_CITY, x: r1(factory.x + 13), y: r1(factory.y + 6) }, "fl")}
 </svg>
 `;
 
