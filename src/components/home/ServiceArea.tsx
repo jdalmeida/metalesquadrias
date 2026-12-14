@@ -21,6 +21,28 @@ export function ServiceArea() {
 					região de Cachoeira do Sul e da região de Santa Maria.
 				</p>
 
+				<figure className="mt-10 max-w-3xl">
+					<img
+						src="/mapa-cidades-atendidas.svg"
+						width={800}
+						height={702}
+						loading="lazy"
+						decoding="async"
+						alt="Mapa do Rio Grande do Sul com as cidades atendidas em vermelho: Vale do Rio Pardo, Vale do Taquari, região de Cachoeira do Sul e região de Santa Maria, com a fábrica em Santa Cruz do Sul."
+						className="h-auto w-full rounded-lg border border-border-subtle bg-background"
+					/>
+					<figcaption className="mt-3 flex flex-wrap gap-x-6 gap-y-2 text-sm text-foreground">
+						<span className="flex items-center gap-2">
+							<span className="size-3 rounded-sm bg-primary/35" aria-hidden />
+							Cidades atendidas
+						</span>
+						<span className="flex items-center gap-2">
+							<span className="size-3 rounded-full bg-strong ring-2 ring-background" aria-hidden />
+							Fábrica em Santa Cruz do Sul
+						</span>
+					</figcaption>
+				</figure>
+
 				<div className="mt-10 grid gap-10 md:grid-cols-2 xl:grid-cols-4">
 					{SERVICE_REGIONS.map((region) => (
 						<div key={region.id}>
