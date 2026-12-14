@@ -199,7 +199,7 @@ entender do que a empresa se trata.
 ## 9. Dados importantes
 
 1. **Ano de fundação.** 1989
-2. **Raio de atendimento.** Vale do Rio Pardo, Vale do Taquari e região de Santa Maria (COREDE Central). Ampliado em 14/12/2026; a lista de municípios fica em `src/lib/service-area.ts`.
+2. **Raio de atendimento.** Vale do Rio Pardo, Vale do Taquari, região de Cachoeira do Sul (Cachoeira do Sul, Paraíso do Sul, Novo Cabrais e Restinga Seca) e região de Santa Maria (COREDE Central). Ampliado em 14/12/2026; a lista de municípios fica em `src/lib/service-area.ts`.
 3. **Prazo médio real** Depende do local e do tipo de peça tudo é sob medida.
 4. **Existe garantia?** Depende da peça
 5. **Faz manutenção de cortina/porta automatizada que não foi instalada pela empresa?** Sim

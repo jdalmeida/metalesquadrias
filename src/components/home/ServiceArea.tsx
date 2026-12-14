@@ -17,11 +17,11 @@ export function ServiceArea() {
 				</h2>
 				<p className="mt-4 max-w-2xl text-foreground">
 					A fábrica fica em Santa Cruz do Sul. A nossa equipe faz a medição e a
-					instalação nas cidades do Vale do Rio Pardo, do Vale do Taquari e da
-					região de Santa Maria.
+					instalação nas cidades do Vale do Rio Pardo, do Vale do Taquari, da
+					região de Cachoeira do Sul e da região de Santa Maria.
 				</p>
 
-				<div className="mt-10 grid gap-10 md:grid-cols-3">
+				<div className="mt-10 grid gap-10 md:grid-cols-2 xl:grid-cols-4">
 					{SERVICE_REGIONS.map((region) => (
 						<div key={region.id}>
 							<h3 className="flex items-center gap-2 font-heading text-lg font-semibold text-strong">

@@ -50,7 +50,7 @@ const PAGE: ServicePage = {
 	faqs: [
 		{
 			q: "Quem faz portão de ferro em Santa Cruz do Sul?",
-			a: "A Metal Esquadrias fabrica e instala portão de ferro sob medida desde 1989, na fábrica do Distrito Industrial de Santa Cruz do Sul. Atendemos o Vale do Rio Pardo, o Vale do Taquari e a região de Santa Maria.",
+			a: "A Metal Esquadrias fabrica e instala portão de ferro sob medida desde 1989, na fábrica do Distrito Industrial de Santa Cruz do Sul. Atendemos o Vale do Rio Pardo, o Vale do Taquari, Cachoeira do Sul e a região de Santa Maria.",
 		},
 		{
 			q: "Vocês fazem portão automático?",

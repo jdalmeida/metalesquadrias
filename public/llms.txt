@@ -1,6 +1,6 @@
 # Metal Esquadrias
 
-> Serralheria de fábrica em Santa Cruz do Sul/RS, Brasil, desde 1989. Fabrica e instala peças de ferro sob medida: portões, escadas, guarda-corpos, grades, sacadas, coberturas, pergolados, esquadrias de ferro e cortinas de ferro automatizadas para comércio. Atende o Vale do Rio Pardo, o Vale do Taquari e a região de Santa Maria, no Rio Grande do Sul.
+> Serralheria de fábrica em Santa Cruz do Sul/RS, Brasil, desde 1989. Fabrica e instala peças de ferro sob medida: portões, escadas, guarda-corpos, grades, sacadas, coberturas, pergolados, esquadrias de ferro e cortinas de ferro automatizadas para comércio. Atende o Vale do Rio Pardo, o Vale do Taquari, Cachoeira do Sul e a região de Santa Maria, no Rio Grande do Sul.
 
 Endereço: R. Ver. Rudi Müler, 101, Distrito Industrial, Santa Cruz do Sul/RS, CEP 96835-743.
 Telefone: (51) 3715-3326. WhatsApp: (51) 99849-3450.
@@ -25,7 +25,7 @@ Pelo WhatsApp (51) 99849-3450: enviar uma foto do local, a medida aproximada e a
 
 ## Área de atendimento
 
-A fábrica fica em Santa Cruz do Sul. A medição e a instalação são feitas nos 78 municípios abaixo, que formam os Conselhos Regionais de Desenvolvimento (COREDEs) Vale do Rio Pardo, Vale do Taquari e Central, segundo a Secretaria de Planejamento do Rio Grande do Sul. Para cidades fora da lista, consultar pelo WhatsApp.
+A fábrica fica em Santa Cruz do Sul. A medição e a instalação são feitas nos 82 municípios abaixo: os que formam os Conselhos Regionais de Desenvolvimento (COREDEs) Vale do Rio Pardo, Vale do Taquari e Central, segundo a Secretaria de Planejamento do Rio Grande do Sul, e quatro municípios do COREDE Jacuí Centro, entre Santa Cruz do Sul e Santa Maria. Para cidades fora da lista, consultar pelo WhatsApp.
 
 ### Vale do Rio Pardo (23 municípios)
 
@@ -34,6 +34,10 @@ Arroio do Tigre, Boqueirão do Leão, Candelária, Encruzilhada do Sul, Estrela 
 ### Vale do Taquari (36 municípios)
 
 Anta Gorda, Arroio do Meio, Arvorezinha, Bom Retiro do Sul, Canudos do Vale, Capitão, Colinas, Coqueiro Baixo, Cruzeiro do Sul, Dois Lajeados, Doutor Ricardo, Encantado, Estrela, Fazenda Vilanova, Forquetinha, Ilópolis, Imigrante, Lajeado, Marques de Souza, Muçum, Nova Bréscia, Paverama, Poço das Antas, Pouso Novo, Progresso, Putinga, Relvado, Roca Sales, Santa Clara do Sul, Sério, Tabaí, Taquari, Teutônia, Travesseiro, Vespasiano Corrêa, Westfália.
+
+### Região de Cachoeira do Sul (COREDE Jacuí Centro, 4 municípios)
+
+Cachoeira do Sul, Novo Cabrais, Paraíso do Sul, Restinga Seca.
 
 ### Região de Santa Maria (COREDE Central, 19 municípios)
 

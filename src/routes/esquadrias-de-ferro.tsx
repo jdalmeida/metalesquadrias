@@ -77,7 +77,7 @@ const PAGE: ServicePage = {
 		},
 		{
 			q: "Atendem obras fora de Santa Cruz do Sul?",
-			a: "Sim. Atendemos o Vale do Rio Pardo, o Vale do Taquari e a região de Santa Maria, com medição e instalação feitas pela nossa equipe. A lista de cidades está na página inicial.",
+			a: "Sim. Atendemos o Vale do Rio Pardo, o Vale do Taquari, Cachoeira do Sul e a região de Santa Maria, com medição e instalação feitas pela nossa equipe. A lista de cidades está na página inicial.",
 		},
 		FAQS[2],
 	],

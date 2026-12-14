@@ -1,10 +1,11 @@
 /**
  * Área de atendimento confirmada pelo proprietário em 14/12/2026:
- * Vale do Rio Pardo, Vale do Taquari e região de Santa Maria.
+ * Vale do Rio Pardo, Vale do Taquari, região de Cachoeira do Sul e região de Santa Maria.
  *
  * Municípios conforme a composição oficial dos COREDEs do RS
  * (Perfis Regionais 2015, Secretaria de Planejamento do RS):
- * Vale do Rio Pardo (23), Vale do Taquari (36) e Central (19).
+ * Vale do Rio Pardo (23), Vale do Taquari (36) e Central (19), mais
+ * 4 municípios do COREDE Jacuí Centro, no caminho entre Santa Cruz e Santa Maria.
  *
  * Fonte do site e do schema (areaServed). O public/llms.txt repete esta lista:
  * ao mudar uma cidade aqui, mudar lá também.
@@ -91,6 +92,16 @@ export const SERVICE_REGIONS: ServiceRegion[] = [
 		].sort(byName),
 	},
 	{
+		id: "regiao-de-cachoeira-do-sul",
+		name: "Região de Cachoeira do Sul",
+		cities: [
+			"Cachoeira do Sul",
+			"Novo Cabrais",
+			"Paraíso do Sul",
+			"Restinga Seca",
+		].sort(byName),
+	},
+	{
 		id: "regiao-de-santa-maria",
 		name: "Região de Santa Maria",
 		cities: [
@@ -119,7 +130,7 @@ export const SERVICE_REGIONS: ServiceRegion[] = [
 
 /** Frase curta com artigos, para texto corrido: "Atendemos {SERVICE_AREA_SUMMARY}." */
 export const SERVICE_AREA_SUMMARY =
-	"o Vale do Rio Pardo, o Vale do Taquari e a região de Santa Maria";
+	"o Vale do Rio Pardo, o Vale do Taquari, Cachoeira do Sul e a região de Santa Maria";
 
 /** Cidades mais citadas em buscas, para texto corrido (não substitui a lista). */
 export const MAIN_CITIES = [
@@ -132,6 +143,7 @@ export const MAIN_CITIES = [
 	"Estrela",
 	"Teutônia",
 	"Encantado",
+	"Cachoeira do Sul",
 	"Santa Maria",
 ];
 
