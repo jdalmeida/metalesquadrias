@@ -11,11 +11,11 @@ const PAGE: ServicePage = {
 	path: "/cobertura-metalica",
 	service: "Cobertura metálica, pergolado e estrutura de ferro",
 	title:
-		"Cobertura metálica e estrutura de ferro em Santa Cruz do Sul — Metal Esquadrias",
+		"Cobertura metálica e estrutura de ferro em Santa Cruz do Sul e região — Metal Esquadrias",
 	description:
-		"Cobertura metálica de garagem, entrada e estacionamento, pergolado e estrutura de ferro para pavilhão, sob medida. Serralheria em Santa Cruz do Sul.",
+		"Cobertura metálica de garagem, entrada e estacionamento, pergolado e estrutura de ferro para pavilhão, sob medida. Santa Cruz do Sul, Vales e Santa Maria.",
 	kicker: "Para casa, comércio e pavilhão",
-	h1: "Cobertura metálica e estrutura de ferro em Santa Cruz do Sul",
+	h1: "Cobertura metálica e estrutura de ferro em Santa Cruz do Sul e região",
 	text: "Cobertura de garagem, entrada e estacionamento, pergolado e estrutura de telhado para pavilhão. Fabricamos na nossa fábrica e montamos na obra.",
 	cta: "Pedir orçamento de cobertura",
 	message: WHATSAPP_MESSAGES.paginaCobertura,

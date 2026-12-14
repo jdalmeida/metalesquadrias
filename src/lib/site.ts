@@ -63,6 +63,8 @@ export const WHATSAPP_MESSAGES = {
 		"Olá, vim pela página de escadas do site e quero pedir um orçamento de escada ou guarda-corpo.",
 	paginaGrades:
 		"Olá, vim pela página de grades do site e quero pedir um orçamento de grade ou sacada. Posso enviar uma foto do local?",
+	cidades:
+		"Olá, vim pela lista de cidades atendidas do site e quero saber se vocês atendem a minha cidade. Minha cidade é:",
 	paginaCobertura:
 		"Olá, vim pela página de coberturas do site e quero pedir um orçamento de cobertura ou estrutura metálica.",
 } as const;

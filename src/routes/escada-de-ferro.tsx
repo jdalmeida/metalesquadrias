@@ -11,11 +11,11 @@ const PAGE: ServicePage = {
 	path: "/escada-de-ferro",
 	service: "Escada de ferro e guarda-corpo sob medida",
 	title:
-		"Escada de ferro e guarda-corpo em Santa Cruz do Sul — Metal Esquadrias",
+		"Escada de ferro e guarda-corpo em Santa Cruz do Sul e região — Metal Esquadrias",
 	description:
 		"Escada de ferro, escada de mezanino, corrimão e guarda-corpo sob medida para casa, comércio e pavilhão. Medição no local e orçamento por escrito.",
 	kicker: "Para casa, comércio e pavilhão",
-	h1: "Escada de ferro e guarda-corpo sob medida em Santa Cruz do Sul",
+	h1: "Escada de ferro e guarda-corpo sob medida em Santa Cruz do Sul e região",
 	text: "Fabricamos a escada para o espaço da sua obra, com corrimão e guarda-corpo. Também fazemos só o corrimão ou o guarda-corpo para escada de alvenaria.",
 	cta: "Pedir orçamento de escada",
 	message: WHATSAPP_MESSAGES.paginaEscadas,

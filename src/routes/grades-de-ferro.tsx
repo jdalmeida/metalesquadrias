@@ -10,11 +10,11 @@ import { WHATSAPP_MESSAGES } from "#/lib/site";
 const PAGE: ServicePage = {
 	path: "/grades-de-ferro",
 	service: "Grades de ferro e guarda-corpo de sacada",
-	title: "Grades de ferro e sacadas em Santa Cruz do Sul — Metal Esquadrias",
+	title: "Grades de ferro e sacadas em Santa Cruz do Sul e região — Metal Esquadrias",
 	description:
-		"Grade de janela, guarda-corpo de sacada, gradil de frente de casa e grade de piscina, em ferro e sob medida. Serralheria em Santa Cruz do Sul.",
+		"Grade de janela, guarda-corpo de sacada, gradil de frente de casa e grade de piscina, em ferro e sob medida. Santa Cruz do Sul, Vales e Santa Maria.",
 	kicker: "Para casa e condomínio",
-	h1: "Grades de ferro e sacadas sob medida em Santa Cruz do Sul",
+	h1: "Grades de ferro e sacadas sob medida em Santa Cruz do Sul e região",
 	text: "Grade de janela, guarda-corpo de sacada, gradil de frente e grade de piscina, fabricados para a medida do local e instalados pela nossa equipe.",
 	cta: "Enviar foto do local",
 	message: WHATSAPP_MESSAGES.paginaGrades,

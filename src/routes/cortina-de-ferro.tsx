@@ -10,11 +10,11 @@ import { WHATSAPP_MESSAGES } from "#/lib/site";
 const PAGE: ServicePage = {
 	path: "/cortina-de-ferro",
 	service: "Cortina de ferro e porta de rolo automatizada",
-	title: "Cortina de ferro para loja em Santa Cruz do Sul — Metal Esquadrias",
+	title: "Cortina de ferro para loja em Santa Cruz do Sul e região — Metal Esquadrias",
 	description:
-		"Cortina de ferro e porta de rolo automatizada para comércio, com motor, instalação e manutenção, inclusive de cortina de outra empresa. Santa Cruz do Sul.",
+		"Cortina de ferro e porta de rolo automatizada para loja, com motor, instalação e manutenção, inclusive de outra empresa. Santa Cruz do Sul, Vales e Santa Maria.",
 	kicker: "Para lojas e comércios",
-	h1: "Cortina de ferro para loja em Santa Cruz do Sul",
+	h1: "Cortina de ferro para loja em Santa Cruz do Sul e região",
 	text: "Cortina e porta de rolo automatizada, com motor e chave de comando, instalada pela nossa equipe. Também fazemos manutenção de cortina instalada por outra empresa.",
 	cta: "Pedir orçamento de cortina",
 	message: WHATSAPP_MESSAGES.paginaCortina,

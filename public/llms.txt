@@ -1,19 +1,47 @@
 # Metal Esquadrias
 
-> Serralheria de fábrica em Santa Cruz do Sul/RS, Brasil, desde 1989. Fabricação e instalação sob medida de portões, escadas, grades, sacadas, pergolados e cortinas de ferro automatizadas.
+> Serralheria de fábrica em Santa Cruz do Sul/RS, Brasil, desde 1989. Fabrica e instala peças de ferro sob medida: portões, escadas, guarda-corpos, grades, sacadas, coberturas, pergolados, esquadrias de ferro e cortinas de ferro automatizadas para comércio. Atende o Vale do Rio Pardo, o Vale do Taquari e a região de Santa Maria, no Rio Grande do Sul.
 
 Endereço: R. Ver. Rudi Müler, 101, Distrito Industrial, Santa Cruz do Sul/RS, CEP 96835-743.
 Telefone: (51) 3715-3326. WhatsApp: (51) 99849-3450.
 Horário: seg a sex, 7h–12h e 13h–18h. Sáb e dom fechado.
 Instagram: @metalesquadrias.
 
-Atendimento na Região dos Vales (Taquari e Rio Pardo).
+## O que a empresa faz
 
-Todo orçamento passa por medição no local e é entregue por escrito antes da contratação. O site não publica avaliação ou depoimento fabricado.
+A Metal Esquadrias é uma serralheria de fábrica no Distrito Industrial de Santa Cruz do Sul. Fabrica peças de ferro sob medida para obras residenciais, comerciais e industriais, com medição no local, orçamento por escrito e instalação feita pela equipe própria.
+
+- Especialidade: cortinas de ferro e portas de rolo automatizadas para comércio, com dezenas de instalações em Santa Cruz do Sul e cidades vizinhas.
+- Faz manutenção de cortina e porta automatizada instalada por outra empresa.
+- Recebe projeto de arquiteto ou construtora com detalhamento, ou desenvolve a solução junto.
+- Materiais: ferro carbono e aço galvanizado. Não trabalha com alumínio ou PVC.
+- Preço: cada peça é sob medida, então o valor sai depois da medição. O orçamento é gratuito.
+- Pagamento: parte antes da fabricação e o restante após a instalação, com opção de parcelamento.
+- Prazo e garantia dependem da peça e vêm por escrito no orçamento.
+
+## Como pedir orçamento
+
+Pelo WhatsApp (51) 99849-3450: enviar uma foto do local, a medida aproximada e a cidade. A equipe avalia e agenda a medição no local.
+
+## Área de atendimento
+
+A fábrica fica em Santa Cruz do Sul. A medição e a instalação são feitas nos 78 municípios abaixo, que formam os Conselhos Regionais de Desenvolvimento (COREDEs) Vale do Rio Pardo, Vale do Taquari e Central, segundo a Secretaria de Planejamento do Rio Grande do Sul. Para cidades fora da lista, consultar pelo WhatsApp.
+
+### Vale do Rio Pardo (23 municípios)
+
+Arroio do Tigre, Boqueirão do Leão, Candelária, Encruzilhada do Sul, Estrela Velha, General Câmara, Herveiras, Ibarama, Lagoa Bonita do Sul, Mato Leitão, Pantano Grande, Passa Sete, Passo do Sobrado, Rio Pardo, Santa Cruz do Sul, Segredo, Sinimbu, Sobradinho, Tunas, Vale do Sol, Vale Verde, Venâncio Aires, Vera Cruz.
+
+### Vale do Taquari (36 municípios)
+
+Anta Gorda, Arroio do Meio, Arvorezinha, Bom Retiro do Sul, Canudos do Vale, Capitão, Colinas, Coqueiro Baixo, Cruzeiro do Sul, Dois Lajeados, Doutor Ricardo, Encantado, Estrela, Fazenda Vilanova, Forquetinha, Ilópolis, Imigrante, Lajeado, Marques de Souza, Muçum, Nova Bréscia, Paverama, Poço das Antas, Pouso Novo, Progresso, Putinga, Relvado, Roca Sales, Santa Clara do Sul, Sério, Tabaí, Taquari, Teutônia, Travesseiro, Vespasiano Corrêa, Westfália.
+
+### Região de Santa Maria (COREDE Central, 19 municípios)
+
+Agudo, Dilermando de Aguiar, Dona Francisca, Faxinal do Soturno, Formigueiro, Itaara, Ivorá, Jari, Júlio de Castilhos, Nova Palma, Pinhal Grande, Quevedos, Santa Maria, São João do Polêsine, São Martinho da Serra, São Pedro do Sul, Silveira Martins, Toropi, Tupanciretã.
 
 ## Páginas
 
-- [Página inicial](https://metalesquadrias.com.br/): serviços, como funciona o processo, trabalhos realizados e perguntas frequentes.
+- [Página inicial](https://metalesquadrias.com.br/): serviços, como funciona o processo, trabalhos realizados, cidades atendidas e perguntas frequentes.
 - [Para arquitetos](https://metalesquadrias.com.br/para-arquitetos): envio de projeto e detalhamento para orçamento.
 - [Para construtoras](https://metalesquadrias.com.br/para-construtoras): escopo, valor e prazo para obras residenciais, comerciais e industriais.
 - [Casa e comércio](https://metalesquadrias.com.br/casa-e-comercio): orçamento a partir de foto e medida aproximada do local.
@@ -29,8 +57,8 @@ Todo orçamento passa por medição no local e é entregue por escrito antes da 
 - Cortinas e portas de rolo automatizadas
 - Manutenção de cortinas de outras instalações
 - Portões sociais e basculantes
+- Motor e conserto de portão
 - Escadas e guarda-corpos
 - Grades e sacadas
-- Pergolados e estruturas de ferro
+- Coberturas, pergolados e estruturas de ferro
 - Esquadrias de ferro (janelas e portas)
-- Motor e conserto de portão

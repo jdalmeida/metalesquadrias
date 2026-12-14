@@ -1,5 +1,6 @@
 import { usePostHog } from "@posthog/react";
 import { Instagram } from "lucide-react";
+import { SERVICE_AREA_SUMMARY } from "#/lib/service-area";
 import { NAP } from "#/lib/site";
 
 const FOOTER_LINKS = [
@@ -29,6 +30,15 @@ export function Footer() {
 					<p className="mt-4 max-w-xs text-sm text-on-dark-muted">
 						Serralheria de fábrica em Santa Cruz do Sul, especializada em ferro
 						sob medida.
+					</p>
+					<p className="mt-3 max-w-xs text-sm text-on-dark-muted">
+						Atendemos {SERVICE_AREA_SUMMARY}.{" "}
+						<a
+							href="/#cidades-atendidas"
+							className="text-on-dark underline-offset-2 hover:text-primary hover:underline"
+						>
+							Ver cidades atendidas
+						</a>
 					</p>
 					<a
 						href={NAP.instagramHref}

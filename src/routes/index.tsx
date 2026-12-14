@@ -9,12 +9,13 @@ import { Gallery } from "#/components/home/Gallery";
 import { Header } from "#/components/home/Header";
 import { Hero } from "#/components/home/Hero";
 import { HowItWorks } from "#/components/home/HowItWorks";
+import { ServiceArea } from "#/components/home/ServiceArea";
 import { Services } from "#/components/home/Services";
 import { TrustBar } from "#/components/home/TrustBar";
 import { faqSchema, jsonLd } from "#/lib/schema";
 import { canonical } from "#/lib/site";
 
-const TITLE = "Metal Esquadrias — Serralheria em Santa Cruz do Sul";
+const TITLE = "Metal Esquadrias — Serralheria em Santa Cruz do Sul e região";
 const DESCRIPTION =
 	"Serralheria em Santa Cruz do Sul: portões, escadas, grades, sacadas, pergolados e cortinas de ferro automatizadas, sob medida, com medição e instalação.";
 
@@ -47,6 +48,7 @@ function Home() {
 				<HowItWorks />
 				<Gallery />
 				<About />
+				<ServiceArea />
 				<Faq />
 				<FinalCta />
 			</main>

@@ -1,4 +1,5 @@
 import type { FaqItem } from "#/lib/schema";
+import { MAIN_CITIES, SERVICE_AREA_SUMMARY } from "#/lib/service-area";
 
 export const FAQS: FaqItem[] = [
 	{
@@ -16,6 +17,10 @@ export const FAQS: FaqItem[] = [
 	{
 		q: "Tem garantia?",
 		a: "Depende da peça. A condição de garantia vem descrita no orçamento.",
+	},
+	{
+		q: "Quais cidades vocês atendem?",
+		a: `A fábrica fica em Santa Cruz do Sul e atendemos ${SERVICE_AREA_SUMMARY}, com medição e instalação feitas pela nossa equipe. Entre as cidades atendidas estão ${MAIN_CITIES.slice(0, -1).join(", ")} e ${MAIN_CITIES.at(-1)}. A lista completa está na página inicial, na seção Cidades atendidas.`,
 	},
 	{
 		q: "Vocês atendem projeto de arquiteto?",
